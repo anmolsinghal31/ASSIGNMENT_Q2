@@ -1,0 +1,11 @@
+COMPANY BILLING AND SUBSCRIPTION POLICY
+Last Updated: January 2026
+
+1. REFUND ELIGIBILITY
+Customers are eligible for a full 100% refund on any software subscription plan if the request is submitted via the support dashboard within exactly 14 calendar days of the initial purchase date. Any refund requested on day 15 or later will be automatically denied.
+
+2. PAYMENT METHODS ACCEPTED
+Our enterprise platform currently processes payments exclusively through Visa, Mastercard, American Express, and corporate PayPal accounts. We do not support cryptocurrency or direct bank wire transfers at this time.
+
+3. ACCOUNT DEACTIVATION
+If a subscription payment fails, our billing engine attempts to charge the card on file 3 additional times over a 7-day grace period. If payment clears by day 7, service continues uninterrupted. If payment fails after the 3rd attempt, the account is automatically locked and flagged for escalation.

@@ -1,0 +1,11 @@
+INTERNAL IT SECURITY PROTOCOLS & PASSWORDS
+Confidential Document - Internal Use Only
+
+1. REMOTE VPN NETWORK ACCESS
+All staff members operating remotely must authenticate their connection using the secure corporate gateway at vpn.globalcorp.com. Multi-factor authentication (MFA) via the official mobile authenticator app is mandatory for every login session.
+
+2. PASSWORD EXPIRATION COMPLEXITY
+System passwords must be updated by employees once every 90 days. New passwords must contain at least 14 characters, including 1 uppercase letter, 1 number, and at least 2 special symbols (such as !, @, #, or $).
+
+3. REPORTING SECURITY BREACHES
+If an employee suspects a phishing attempt or spots suspicious background activity on their local workstation, they must immediately forward the message details or event log snapshots to security@globalcorp.com. The security response team handles critical ticket escalations within an estimated window of 20 business minutes.
